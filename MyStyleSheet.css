@@ -1,0 +1,50 @@
+body {
+	background-color: rgb(260, 13, 4);
+	font-family: "Times New Roman", Times, Serif;
+	font-size: 12pt;
+	color: rgb(255, 255, 255); /* White for body text*/
+	text-align: center; /* Keeps paragraphs left-aligned*/
+}
+h1 {
+	display: inline-block; /* Shrinks width to fit text*/
+	background-color: rgb(245, 70, 60); /* Background only around text*/
+	font-size: 32pt;
+	color: White; /* correct casing */
+	padding: 5px 10px; /* Space around the text */
+	margin: 20px auto; /* Centers the h1 horizontally */
+	text-align: center; /* Centers text inside the h1 box */
+}
+
+h2{
+	text-align: left; /* Keeps paragraphs left-aligned*/
+	background-color: rgb(99, 69, 151); /* Dark maroon for body text*/
+	color: rgb(255, 227, 227);	/* Bright red text*/
+}
+
+img {
+	display: block;	/* Makes the image act as a block element */
+	float: left;	/* Aligns the image to the left*/
+	margin: 0 15px 15px 0; /* Adds space around image: top right bottom left*/
+}
+
+p{
+	background-color: rgb(255, 117, 118);
+	font-family: "Times New Roman", Times, serif;
+	font-size: 12pt;
+}
+
+p.shrt{
+	display: inline block;	/* Sh dth to fit content*/
+	background-color: rgb(255, 117, 118); /* Background only around text*/
+	width: 600px;	/* Fixed width of container*/
+	padding: 5px 10px;	/* Optional spacing around text*/
+	margin: 10px 0;	/* vertical spacing */
+	text-align: center;
+}
+.row{
+	display: flex;	
+	gap: 20px;
+}
+li{
+	text-align:left;
+}
